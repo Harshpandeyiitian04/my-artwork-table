@@ -1,0 +1,30 @@
+.surface-card {
+  background: var(--surface-card, #ffffff);
+  padding: 2rem;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.p-m-4 {
+  margin: 1.5rem;
+}
+
+.p-text-center {
+  text-align: center;
+}
+
+.surface-100 {
+  background-color: var(--surface-100, #f5f5f5);
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.p-text-highlighter {
+  font-weight: bold;
+  color: var(--primary-color, #10b981);
+}
+
+.p-fluid .p-button {
+  width: 100%;
+}
